@@ -1,0 +1,6 @@
+gcc -Wall -O2 vmsim.c -o vmsim
+gcc pa2_test.c -o pa2_test
+pa2_test
+
+gcc -Wall -O2 vmsim.c -o vmsim
+pa2_test
